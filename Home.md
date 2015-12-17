@@ -38,9 +38,3 @@ http://www.macwright.org/2015/03/23/geojson-second-bite.html
 ###Future versions
 
 In future iterations we hope to be able to (1) pull different types of alert data (such as FORMA and Terra-I) directly from the Global Forest Watch API and (2) send out automated text messages (as soon as we have enough cell phone numbers).
-
----
-
-This project was financed by a Global Forest Watch Small Grant. We thank for WRIs grateful non-financial and financial support. We also thank CartoDB for making their awesome technology available to us at a lower cost.
-
-The project's license is ... If you would like to build something similar for your organization, if you are a researcher who needs similar data or if you want to get involved please contact ....
