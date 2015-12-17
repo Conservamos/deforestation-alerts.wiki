@@ -1,0 +1,3 @@
+This project was financed by a Global Forest Watch Small Grant. We thank for WRIs grateful non-financial and financial support. We also thank CartoDB for making their awesome technology available to us at a lower cost.
+
+The project's license is ... If you would like to build something similar for your organization, if you are a researcher who needs similar data or if you want to get involved please contact ....
