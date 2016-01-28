@@ -1,11 +1,6 @@
 #The Conservamos deforestation alert mechanism
 
-
-The mechanism works as follows: It uses geographic information on private protected areas provided by both SERFOR, the , at the Ministry of Agriculture (for conservation and ecotourism concessions) and SERNANP, the , at the Ministry of the Environment (for ACPs Privately Protected Areas ) in the form of shape files and matches these shape files to the FORMA data product indicating suspected deforestation. The result is matched to SPDA's own contact database of stakeholders in private conservation and alerts with contact information are written into a Google Sheet that Conservamos uses as a todo list of suspected deforestation cases that they work through in collaboration with SPDA's legal team.
-
-The result is also projected on a CartoDB map that allows staff to navigate to suspected deforestation cases, check existing satellite imagery and potentially buy high-resolution imagery from Digital Globe enabled by a forthcoming [CartoDB feature]()
-
-###On the FORMA alert
+The Conservamos alert mechanism uses geographic information on private protected areas provided by both SERFOR, the forestry service at the Ministry of Agriculture (for conservation and ecotourism concessions) and SERNANP, the service in charge of protected areas at the Ministry of the Environment (for ACPs Privately Protected Areas) in the form of shape files and matches these shape files to University of Maryland data (for technical information see [Hansen et al. 2013](http://science.sciencemag.org/content/342/6160/850.full?ijkey=qi7xw32vGj1mc&keytype=ref&siteid=sci)) hosted by [Global Forest Watch](https://wri-01.cartodb.com/tables/per_umd_alerts/public/map) indicating suspected deforestation. The result is matched to SPDA/Conservamos' own contact database of private conservation stakeholders and alerts with contact information are written into a Google Sheet that Conservamos uses as a todo list of suspected deforestation cases that they work through in collaboration with SPDA's legal team. This Google Sheet is shared with other NGOs working on private conservation in Peru. If you are interested in getting access please get in touch via [email](mailto:christel.scheske@gmail.com).
 
 ###On private protected area data
 
@@ -13,11 +8,9 @@ The result is also projected on a CartoDB map that allows staff to navigate to s
 
 ###Tech
 
-The core logic of the system is written in Python (2.7). It makes use of the Google Drive API in its [v2]() and writes to a Google Sheet with the help of [Gdata](). Geographical operations and transformations are performed with Fiona and Shapely. It also needs XYZ to be installed. Run the requirements.txt doc with ... in order to install all dependencies.
+The script used is written in Python (2.7). It makes use of the Google Drive API in its [v2](https://developers.google.com/api-client-library/python/guide/aaa_client_secrets) and writes to a Google Sheet with the help of [GSpread](https://github.com/burnash/gspread). Geographical operations, transformations and indexation are performed with Fiona, Shapely and Rtree
 
-Documentation for the [Python Client for the Google Drive API](https://developers.google.com/api-client-library/python/guide/aaa_client_secrets)
-
-You need to create your own OAuth 2.0 credentials, download the 'clients-secret.json'-file that the Google API's web interface will generate for you when you create credentials . The file contains the client ID, client secret, and other OAuth 2.0 parameters. More detail on this can be found [here](). Make sure not to expose this file to anybody, that also probably means including it in .gitignore so that you do not accidentally share the file when pushing to Github. You can also just store it in the folder you normally use for private keys. As soon as you're set with this file, make sure to change the files origin in the alert script. 
+In order to run the script on your machine you may need to install a number of additional dependencies. You will also need to create your own OAuth 2.0 credentials, download the 'clients-secret.json'-file that the Google API's web interface will generate for you when you create credentials . The file contains the client ID, client secret, and other OAuth 2.0 parameters. More detail on this can be found [here](). Make sure not to expose this file to anybody, that also probably means including it in .gitignore so that you do not accidentally share the file when pushing to Github. You can also just store it in the folder you normally use for private keys. As soon as you're set with this file, make sure to change the file's origin in the alert script. 
 
 ###Lessons learnt
 Read this doc before you jump into a similar project. 
