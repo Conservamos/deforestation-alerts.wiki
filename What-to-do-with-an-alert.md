@@ -2,8 +2,8 @@
 2. Go to [Global Forest Watch](http://www.globalforestwatch.org/) and check with high-res satellite imagery:
   * Enter the coordinates of the alert and zoom into the spot.
   * You can now choose between different types of satellite layers.
-3. Head to high-res imagery providers and see whether there's a new image to remote-trouth.
-4. ground truth
-5. make a report, publish a blog post (before-after imagery)
+3. Head to high-res imagery providers and see whether there's a new image to remote-truth.
+4. Ground truth
+5. Make a report, publish a blog post (before-after imagery)
 
 
