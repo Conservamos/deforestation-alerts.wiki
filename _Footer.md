@@ -1,3 +1,3 @@
-This project was financed by a Global Forest Watch Small Grant. We thank for WRIs grateful non-financial and financial support. We also thank CartoDB for making their awesome technology available to us at a lower cost.
+This project was financed by a [Global Forest Watch Small Grant](http://www.globalforestwatch.org/getinvolved/apply-to-the-small-grants-fund). We thank for WRI's non-financial and financial support. We also thank [CartoDB](http://cartodb.com/) for their super helpful tech available to us at no cost.
 
-The project's license is ... If you would like to build something similar for your organization, if you are a researcher who needs similar data or if you want to get involved please contact ....
+The project is under an MIT License (MIT). If you would like to build something similar for your organization, if you are a researcher who needs similar data or if you want to get involved please write us an [email](mailto:christel.scheske@gmail.com).
