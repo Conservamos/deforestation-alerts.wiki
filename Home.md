@@ -21,4 +21,4 @@ In order to run the script on your machine you may need to install a number of a
 
 ###Future versions
 
-In future iterations we hope to be able to send out automated text messages (as soon as we have enough cell phone numbers).
+In future iterations we will start clustering alerts, send out automated text messages (as soon as we have a reasonable amount of cell phone numbers in our contact base) and work on front-ends for ground-truthing that could feed back into different scientific data products.
