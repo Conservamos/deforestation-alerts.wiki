@@ -4,7 +4,31 @@ The Conservamos alert mechanism uses geographic information on private protected
 
 ###On private protected area data
 
+There are two main legal tools for private conservation in Peru: Private protected areas, so called areas de conservacion privadas (ACP), and concessions for ecotourism and conservation. The former are established on privately owned lands the latter are granted by the regional or national government to legal entities such as NGOs, companies or individuals.
+
+This is a map of all private conservation areas in Peru: [CartoDB]()
+
+**ACP data:**
+The number of ACPs is continually growing. An updated list of all ACPs can be obtained from the government agency Servicio … SERNANP that is part of the Ministry for the Environment (Ministerio del Ambiente). This Google Spreadsheet holds the same information in machine readable format including a column for an improved index constructed like “ACP” + “-“ + [ACP-number] that we use when working with this data.
+
+A shape file including all areas is available directly from SERNANP:
+
+This Google Drive folder maintained by SPDA contains individual geojsons for each ACP. (or: This repository holds…). File names are the respective indices of each ACP. A map with all of them can be found on the SERNANP website or here: (CartoDB link).
+
+SPDA helps keep these areas updated in the [WDPA database](), which in turn is part of the [Global Forest Watch map]().
+
+(The SPDA's Conservamos initiative helps private protected area owners with their outreach to volunteers and tourists. It therefore maintains a contact database for ACPs. If you are interested in this database please get in touch at [email]().
+
+**Concession data:**
+Data on conservation concessions in Peru is a bit more messy than data on ACPs since several bodies are involved in their administration and supervision: Regional governments, SERFOR and OSINFOR.
+
+Both SERFOR and OSINFOR assemble all conservation data, publishes its own map with concessions that does not include ecotourism and conservation yet and also provides it to the Global Forest Watch platform. It is not open data yet.
+
+SPDA’s Conservamos initiative works on a beta version of a contact database for conservation and ecotourism concessions. If you are interested in this database please get in touch at [email]().
+
 ###On our contact database
+
+
 
 ###Tech
 
